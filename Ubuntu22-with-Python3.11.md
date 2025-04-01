@@ -84,4 +84,8 @@ git clone https://github.com/ROCm/rocPyDecode.git
 > Python module: To use python module, set PYTHONPATH:
 >   + `export PYTHONPATH=/opt/rocm/lib:$PYTHONPATH`
 
+
+>[!IMPORTANT]
+ImportError: /home/AMD/lakshmi/miniconda3/envs/py_3.11/bin/../lib/libstdc++.so.6: version `GLIBCXX_3.4.30' not found (required by /opt/rocm/lib/rocpydecode.cpython-311-x86_64-linux-gnu.so)
+
 conda install -c conda-forge gcc=12.1.0
