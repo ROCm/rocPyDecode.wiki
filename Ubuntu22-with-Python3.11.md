@@ -80,3 +80,8 @@ git clone https://github.com/ROCm/rocPyDecode.git
   make -j8
   sudo make install
   ```
+>[!IMPORTANT]
+> Python module: To use python module, set PYTHONPATH:
+>   + `export PYTHONPATH=/opt/rocm/lib:$PYTHONPATH`
+
+conda install -c conda-forge gcc=12.1.0
